@@ -2,6 +2,10 @@
 
 Project: forward test of the Polymarket "bond" and "hype" strategies. Read [README.md](README.md) for the agreed design and [ARCHITECTURE.md](docs/ARCHITECTURE.md) for the technical layout; [IMPLEMENTATION_PLAN.md](docs/IMPLEMENTATION_PLAN.md) has the build order. The README and architecture files are the source of truth; if code and docs disagree, resolve it deliberately and update the docs.
 
+Platform rules (not migrated yet, so follow `docs/adoption.md` § bondhype for infra and LLM changes):
+
+@~/dev/trading/platform/docs/project-rules.md
+
 ## Ground rules
 
 - **Paper trading only.** Do not add code that places real orders or handles wallets or keys unless the user explicitly asks. Live trading comes only after the go-live gate in the README passes.
